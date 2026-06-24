@@ -1,0 +1,19 @@
+[
+    {
+        "date": "14 April 2026",
+        "summary": "Oil prices dropped on Tuesday as hopes of peace talks between the US and Iran rose, with President Trump saying Tehran has contacted Washington about a potential agreement.",
+        "articleType": "financial"
+    },
+    {
+        "date": "14 April 2026",
+        "summary": "A French quantum computer company, Alice & Bob, is working on developing a reliable quantum computer that can solve complex problems exponentially faster than classical computers. Their approach involves using 'cat qubits' to autonomously correct errors, reducing process complexity and cost.",
+        "articleType": "tech"
+    },
+    {
+        "date": "14 April 2026",
+        "summary": "Lord George Robertson, a government adviser and former Nato secretary general, has accused the UK's leaders of complacency towards defense and warned that the country's security is in peril. He claims the government is underprepared, underinsured, and under attack, and that Britain's national security is at risk. Robertson has called for a 10-year defense investment plan to be implemented without delay.",
+        "articleType": "politics"
+    }
+]
+
+

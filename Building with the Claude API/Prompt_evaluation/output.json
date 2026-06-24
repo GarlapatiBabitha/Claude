@@ -1,0 +1,23 @@
+[
+  {
+    "output": "# One-Day Meal Plan for Marathon Race Preparation\n\nHere is a one-day carb-loading meal plan for a vegetarian athlete preparing for marathon competition:\n\n* **Calorie Target:** Approximately 3200 calories\n* **Macronutrient Breakdown:** Protein (110g), Fat (80g), Carbs (480g)\n\n## Meal Plan:\n\n* **Breakfast (7:00 AM):** Oatmeal (100g dry weight) with banana (120g), raisins (40g), and flaxseeds (15g). Whole milk (240g).\n    * Protein: 18g, Fat: 12g, Carbs: 95g\n\n* **Mid-Morning Snack (10:00 AM):** Whole wheat bread (60g) with peanut butter (25g) and honey (20g).\n    * Protein: 10g, Fat: 14g, Carbs: 55g\n\n* **Lunch (1:00 PM):** Lentil and vegetable soup (300g), whole wheat pita bread (80g), hummus (40g), and a side salad with mixed greens (150g), cucumber (50g), and olive oil dressing (15g).\n    * Protein: 20g, Fat: 18g, Carbs: 100g\n\n* **Afternoon Snack (4:00 PM):** Energy bar (70g - granola-based with oats and dried fruit) with orange juice (250g).\n    * Protein: 12g, Fat: 8g, Carbs: 95g\n\n* **Dinner (7:00 PM):** Chickpea and spinach curry (200g chickpeas + vegetables), basmati rice (150g cooked), whole wheat naan bread (60g), and plain yogurt (100g).\n    * Protein: 35g, Fat: 20g, Carbs: 110g\n\n* **Evening Snack (9:30 PM):** Rice cakes (40g) with almond butter (20g) and banana (100g).\n    * Protein: 10g, Fat: 8g, Carbs: 55g\n\nThis meal plan emphasizes high-quality carbohydrates from whole grains, legumes, and fruits to maximize glycogen storage for marathon endurance. Plant-based proteins from legumes, nuts, and dairy support muscle recovery, while the strategic timing of meals optimizes energy availability for training and competition.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178",
+        "weight": "68",
+        "goal": "Marathon race preparation with carb-loading for endurance performance",
+        "restrictions": "Vegetarian"
+      },
+      "solution_criteria": [
+        "Meal plan includes 4+ meals/snacks distributed throughout the day",
+        "Provides adequate carbohydrates (6-10g per kg body weight) for endurance training",
+        "All meals are vegetarian-compliant with no meat, poultry, or fish",
+        "Realistic, compact format suitable for a single day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a professional endurance athlete (marathon runner) who has specific high-calorie, carb-loading requirements and dietary restrictions (vegetarian), requiring the meal plan to balance performance nutrition with ethical food choices"
+    },
+    "score": 7,
+    "reasoning": "The solution meets all mandatory requirements on the surface: it provides daily caloric total, macronutrient breakdown, and 6 meals with exact foods, portions, and timing. It also satisfies all secondary criteria\u20146+ meals distributed throughout the day, adequate carbohydrates for endurance (7.06g/kg), strict vegetarian compliance, and realistic compact format. However, there is a critical mathematical inconsistency: the individual meal macronutrients sum to approximately 1,360 calories, not the stated 3,200 calories. This suggests either the macronutrient targets are incorrect or the portion sizes are significantly undersized. While this is a calculation/presentation error rather than a missing requirement, it undermines the practical utility of the plan. The solution still technically includes all required elements, preventing a mandatory failure score, but the internal inconsistency is a notable deficiency."
+  }
+]

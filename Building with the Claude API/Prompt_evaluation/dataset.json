@@ -1,0 +1,18 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "68",
+      "goal": "Marathon race preparation with carb-loading for endurance performance",
+      "restrictions": "Vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan includes 4+ meals/snacks distributed throughout the day",
+      "Provides adequate carbohydrates (6-10g per kg body weight) for endurance training",
+      "All meals are vegetarian-compliant with no meat, poultry, or fish",
+      "Realistic, compact format suitable for a single day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a professional endurance athlete (marathon runner) who has specific high-calorie, carb-loading requirements and dietary restrictions (vegetarian), requiring the meal plan to balance performance nutrition with ethical food choices"
+  }
+]
